@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Berkshire Hathaway — Long-Term Value, Enduring Trust</title>
+  <meta name="description" content="Berkshire Hathaway Inc. is a multinational conglomerate holding company headquartered in Omaha, Nebraska. Explore our subsidiaries, investor relations, and leadership."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0a1628;
+      --navy-mid: #122040;
+      --navy-light: #1e3a6e;
+      --gold: #b8965a;
+      --gold-light: #d4ae78;
+      --gold-pale: #f5ead8;
+      --white: #ffffff;
+      --off-white: #fafaf8;
+      --gray-100: #f4f3f0;
+      --gray-200: #e8e6e0;
+      --gray-400: #9b9688;
+      --gray-600: #5c5a53;
+      --gray-800: #2c2b27;
+      --text-body: #3a3830;
+      --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--off-white);
+      color: var(--text-body);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(10, 22, 40, 0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(184, 150, 90, 0.15);
+      transition: var(--transition);
+    }
+    nav.scrolled {
+      background: rgba(10, 22, 40, 0.99);
+      box-shadow: 0 4px 32px rgba(0,0,0,0.3);
+    }
+    .nav-inner {
+      max-width: 1400px; margin: 0 auto;
+      display: flex; align-items: center;
+      padding: 0 40px; height: 72px;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 12px;
+      text-decoration: none;
+    }
+    .nav-logo-mark {
+      width: 38px; height: 38px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700; font-size: 18px; color: var(--navy);
+      flex-shrink: 0;
+    }
+    .nav-logo-text { display: flex; flex-direction: column; }
+    .nav-logo-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 15px; font-weight: 600;
+      color: var(--white); letter-spacing: 0.02em;
+      line-height: 1.1;
+    }
+    .nav-logo-sub {
+      font-size: 10px; color: var(--gold); letter-spacing: 0.15em;
+      text-transform: uppercase; font-weight: 400;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 8px; list-style: none;
+    }
+    .nav-item { position: relative; }
+    .nav-link {
+      color: rgba(255,255,255,0.8); text-decoration: none;
+      font-size: 13.5px; font-weight: 400; letter-spacing: 0.03em;
+      padding: 8px 14px; border-radius: 4px;
+      transition: var(--transition); display: block;
+      white-space: nowrap;
+    }
+    .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.07); }
+    .nav-link.has-dropdown::after {
+      content: '▾'; margin-left: 5px; font-size: 10px; opacity: 0.6;
+    }
+    .dropdown {
+      display: none; position: absolute; top: calc(100% + 8px); left: 0;
+      background: var(--navy-mid); border: 1px solid rgba(184,150,90,0.2);
+      border-radius: 6px; min-width: 200px;
+      box-shadow: 0 12px 48px rgba(0,0,0,0.4);
+      overflow: hidden;
+    }
+    .nav-item:hover .dropdown { display: block; }
+    .dropdown a {
+      display: block; padding: 11px 18px;
+      color: rgba(255,255,255,0.75); font-size: 13px;
+      text-decoration: none; transition: var(--transition);
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+    .dropdown a:last-child { border-bottom: none; }
+    .dropdown a:hover { background: rgba(184,150,90,0.1); color: var(--gold-light); padding-left: 24px; }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy) !important; font-weight: 600 !important;
+      padding: 9px 20px !important; border-radius: 4px;
+    }
+    .nav-cta:hover { opacity: 0.9; background: var(--gold-light) !important; }
+    .nav-mobile-btn {
+      display: none; background: none; border: none; cursor: pointer;
+      color: white; font-size: 22px; padding: 4px;
+    }
+    .mobile-menu {
+      display: none; position: fixed; top: 72px; left: 0; right: 0;
+      background: var(--navy); border-top: 1px solid rgba(184,150,90,0.2);
+      padding: 20px; z-index: 999; max-height: calc(100vh - 72px); overflow-y: auto;
+    }
+    .mobile-menu.open { display: block; }
+    .mobile-menu a {
+      display: block; padding: 13px 16px; color: rgba(255,255,255,0.8);
+      text-decoration: none; font-size: 15px; border-bottom: 1px solid rgba(255,255,255,0.07);
+    }
+    .mobile-menu a:hover { color: var(--gold-light); }
+
+    /* ─── HERO ─── */
+    .hero {
+      min-height: 100vh; position: relative;
+      background: var(--navy);
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 70% 50%, rgba(30, 58, 110, 0.6) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(184,150,90,0.06) 0%, transparent 50%),
+        linear-gradient(160deg, #0a1628 0%, #0d1f3c 50%, #091525 100%);
+    }
+    .hero-grid {
+      position: absolute; inset: 0; opacity: 0.04;
+      background-image: linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .hero-ornament {
+      position: absolute; right: -100px; top: 50%;
+      transform: translateY(-50%);
+      width: 700px; height: 700px;
+      border: 1px solid rgba(184,150,90,0.08);
+      border-radius: 50%;
+    }
+    .hero-ornament::before {
+      content: ''; position: absolute; inset: 60px;
+      border: 1px solid rgba(184,150,90,0.06); border-radius: 50%;
+    }
+    .hero-ornament::after {
+      content: ''; position: absolute; inset: 120px;
+      border: 1px solid rgba(184,150,90,0.04); border-radius: 50%;
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 1400px; margin: 0 auto;
+      padding: 120px 40px 80px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .hero-eyebrow {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 28px;
+    }
+    .hero-eyebrow-line {
+      width: 40px; height: 1px; background: var(--gold);
+    }
+    .hero-eyebrow-text {
+      font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); font-weight: 500;
+    }
+    .hero-headline {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(40px, 5vw, 68px);
+      line-height: 1.1; color: var(--white);
+      font-weight: 600; margin-bottom: 28px;
+    }
+    .hero-headline em {
+      font-style: italic; color: var(--gold-light);
+    }
+    .hero-sub {
+      font-size: 17px; color: rgba(255,255,255,0.55);
+      line-height: 1.75; max-width: 480px; margin-bottom: 44px;
+      font-weight: 300;
+    }
+    .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      color: var(--navy); font-weight: 600; font-size: 14px;
+      padding: 14px 32px; text-decoration: none;
+      letter-spacing: 0.04em; transition: var(--transition);
+      display: inline-block;
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(184,150,90,0.35);
+    }
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,0.25); color: rgba(255,255,255,0.8);
+      font-size: 14px; padding: 14px 32px; text-decoration: none;
+      letter-spacing: 0.04em; transition: var(--transition);
+      display: inline-block;
+    }
+    .btn-outline:hover {
+      border-color: var(--gold); color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+    .hero-stats {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+      animation: fadeInRight 1s ease 0.6s both;
+    }
+    .stat-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      padding: 32px 28px;
+      transition: var(--transition);
+    }
+    .stat-card:hover {
+      background: rgba(255,255,255,0.05);
+      border-color: rgba(184,150,90,0.2);
+    }
+    .stat-card:first-child { border-radius: 8px 0 0 0; }
+    .stat-card:nth-child(2) { border-radius: 0 8px 0 0; }
+    .stat-card:nth-child(3) { border-radius: 0 0 0 8px; }
+    .stat-card:last-child { border-radius: 0 0 8px 0; }
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 38px; color: var(--white); font-weight: 600;
+      line-height: 1; margin-bottom: 6px;
+    }
+    .stat-num span { color: var(--gold); font-size: 24px; }
+    .stat-label { font-size: 12px; color: rgba(255,255,255,0.4); letter-spacing: 0.1em; text-transform: uppercase; }
+    .stat-sub { font-size: 11px; color: var(--gold); margin-top: 4px; }
+
+    /* ─── SECTIONS ─── */
+    section { padding: 100px 0; }
+    .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
+
+    .section-label {
+      display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+    }
+    .section-label-line { width: 32px; height: 1px; background: var(--gold); }
+    .section-label-text {
+      font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+      color: var(--gold); font-weight: 500;
+    }
+    .section-heading {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(30px, 4vw, 46px);
+      color: var(--navy); line-height: 1.2; font-weight: 600;
+    }
+    .section-heading em { font-style: italic; color: var(--gold); }
+    .section-sub {
+      font-size: 16px; color: var(--gray-600); line-height: 1.75;
+      max-width: 560px; margin-top: 16px;
+    }
+
+    /* ─── ABOUT STRIP ─── */
+    .about-strip {
+      background: var(--navy); padding: 80px 0;
+    }
+    .about-strip-inner {
+      max-width: 1400px; margin: 0 auto; padding: 0 40px;
+      display: grid; grid-template-columns: 1fr 2px 1fr; gap: 60px; align-items: center;
+    }
+    .about-strip-divider { background: rgba(184,150,90,0.25); align-self: stretch; }
+    .about-quote {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(20px, 2.5vw, 28px);
+      color: var(--white); line-height: 1.55;
+      font-style: italic; font-weight: 400;
+    }
+    .about-quote-attr {
+      margin-top: 20px; font-size: 12px; letter-spacing: 0.15em;
+      color: var(--gold); text-transform: uppercase;
+    }
+    .about-pillars { display: flex; flex-direction: column; gap: 24px; }
+    .pillar {
+      display: flex; gap: 18px; align-items: flex-start;
+    }
+    .pillar-icon {
+      width: 40px; height: 40px; flex-shrink: 0;
+      border: 1px solid rgba(184,150,90,0.3);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold); font-size: 16px;
+    }
+    .pillar-title { font-size: 14px; font-weight: 600; color: var(--white); margin-bottom: 4px; }
+    .pillar-text { font-size: 13px; color: rgba(255,255,255,0.45); line-height: 1.6; }
+
+    /* ─── SEGMENTS ─── */
+    .segments-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
+      background: var(--gray-200); margin-top: 60px;
+      border: 1px solid var(--gray-200);
+    }
+    .segment-card {
+      background: var(--white); padding: 40px 32px;
+      transition: var(--transition); cursor: default;
+      position: relative; overflow: hidden;
+    }
+    .segment-card::after {
+      content: ''; position: absolute; bottom: 0; left: 0;
+      width: 0; height: 3px; background: var(--gold);
+      transition: width 0.4s ease;
+    }
+    .segment-card:hover::after { width: 100%; }
+    .segment-card:hover { background: var(--off-white); }
+    .segment-icon {
+      font-size: 28px; margin-bottom: 20px; display: block;
+    }
+    .segment-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px; color: var(--navy); margin-bottom: 10px;
+    }
+    .segment-desc { font-size: 13.5px; color: var(--gray-600); line-height: 1.65; }
+    .segment-companies {
+      margin-top: 16px; font-size: 11px; color: var(--gold);
+      letter-spacing: 0.05em; font-weight: 500;
+    }
+
+    /* ─── SUBSIDIARIES ─── */
+    .subsidiaries { background: var(--gray-100); }
+    .subsidiaries-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 60px;
+    }
+    .sub-card {
+      background: var(--white); padding: 36px 32px;
+      border: 1px solid var(--gray-200);
+      transition: var(--transition); text-decoration: none;
+      display: block; position: relative; overflow: hidden;
+    }
+    .sub-card::before {
+      content: ''; position: absolute; top: 0; left: 0;
+      width: 3px; height: 0; background: var(--gold);
+      transition: height 0.4s ease;
+    }
+    .sub-card:hover::before { height: 100%; }
+    .sub-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 48px rgba(0,0,0,0.1);
+      border-color: transparent;
+    }
+    .sub-abbr {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px; color: var(--gold); font-weight: 600;
+      margin-bottom: 4px; line-height: 1;
+    }
+    .sub-name { font-size: 17px; font-weight: 600; color: var(--navy); margin-bottom: 10px; }
+    .sub-desc { font-size: 13px; color: var(--gray-600); line-height: 1.65; margin-bottom: 16px; }
+    .sub-tag {
+      display: inline-block; font-size: 10px; letter-spacing: 0.12em;
+      text-transform: uppercase; color: var(--gold);
+      border: 1px solid rgba(184,150,90,0.3); padding: 4px 10px;
+    }
+
+    /* ─── LETTER HIGHLIGHT ─── */
+    .letter-section {
+      background: var(--navy); position: relative; overflow: hidden;
+    }
+    .letter-bg-text {
+      position: absolute; right: -20px; top: 50%; transform: translateY(-50%);
+      font-family: 'Playfair Display', serif;
+      font-size: 260px; color: rgba(255,255,255,0.02);
+      font-style: italic; white-space: nowrap; pointer-events: none;
+      user-select: none;
+    }
+    .letter-inner {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .letter-year {
+      font-family: 'Playfair Display', serif;
+      font-size: 120px; color: rgba(184,150,90,0.12);
+      line-height: 1; font-weight: 700; margin-bottom: -20px;
+    }
+    .letter-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 3.5vw, 44px);
+      color: var(--white); line-height: 1.2; margin-bottom: 20px;
+    }
+    .letter-title em { font-style: italic; color: var(--gold-light); }
+    .letter-excerpt {
+      font-size: 15px; color: rgba(255,255,255,0.5);
+      line-height: 1.8; margin-bottom: 32px; font-style: italic;
+      border-left: 2px solid rgba(184,150,90,0.3); padding-left: 20px;
+    }
+    .letter-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(184,150,90,0.15);
+      padding: 40px; border-radius: 2px;
+    }
+    .letter-card-label {
+      font-size: 11px; letter-spacing: 0.15em; color: var(--gold);
+      text-transform: uppercase; margin-bottom: 20px;
+    }
+    .letter-card-stat { margin-bottom: 20px; }
+    .letter-card-stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px; color: var(--white); font-weight: 600;
+    }
+    .letter-card-stat-num span { color: var(--gold); }
+    .letter-card-stat-label {
+      font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 4px;
+    }
+    .letter-divider { height: 1px; background: rgba(255,255,255,0.07); margin: 20px 0; }
+    .letter-btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--gold); font-size: 13px; text-decoration: none;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      transition: var(--transition); font-weight: 500;
+    }
+    .letter-btn::after { content: '→'; transition: transform 0.3s ease; }
+    .letter-btn:hover::after { transform: translateX(4px); }
+
+    /* ─── LEADERSHIP ─── */
+    .leadership-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 2px;
+      margin-top: 60px; background: var(--gray-200);
+    }
+    .leader-card {
+      background: var(--white); padding: 48px 40px;
+      display: grid; grid-template-columns: 120px 1fr; gap: 32px;
+      align-items: start; transition: var(--transition);
+    }
+    .leader-card:hover { background: var(--off-white); }
+    .leader-avatar {
+      width: 100px; height: 100px;
+      background: var(--navy);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif;
+      font-size: 36px; color: var(--gold); font-weight: 600;
+    }
+    .leader-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px; color: var(--navy); margin-bottom: 4px;
+    }
+    .leader-title { font-size: 12px; letter-spacing: 0.12em; color: var(--gold); text-transform: uppercase; margin-bottom: 16px; }
+    .leader-bio { font-size: 14px; color: var(--gray-600); line-height: 1.7; }
+    .leader-more {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 16px; font-size: 12px; color: var(--navy);
+      text-decoration: none; font-weight: 500; letter-spacing: 0.05em;
+      transition: var(--transition);
+    }
+    .leader-more:hover { color: var(--gold); }
+    .leader-more::after { content: '→'; }
+
+    /* ─── NEWS ─── */
+    .news { background: var(--gray-100); }
+    .news-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 24px; margin-top: 60px;
+    }
+    .news-card {
+      background: var(--white); text-decoration: none;
+      border: 1px solid var(--gray-200);
+      transition: var(--transition); display: block; overflow: hidden;
+    }
+    .news-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.1);
+    }
+    .news-card-img {
+      height: 200px;
+      background: linear-gradient(135deg, var(--navy-light), var(--navy));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Playfair Display', serif; font-size: 60px; color: rgba(184,150,90,0.3);
+      font-style: italic;
+    }
+    .news-card.featured .news-card-img { height: 260px; font-size: 100px; }
+    .news-card-body { padding: 28px; }
+    .news-date { font-size: 11px; letter-spacing: 0.1em; color: var(--gold); text-transform: uppercase; margin-bottom: 10px; }
+    .news-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px; color: var(--navy); line-height: 1.3; margin-bottom: 12px;
+    }
+    .news-card:not(.featured) .news-title { font-size: 16px; }
+    .news-excerpt { font-size: 13.5px; color: var(--gray-600); line-height: 1.65; }
+    .news-read {
+      display: inline-flex; align-items: center; gap: 8px;
+      margin-top: 16px; font-size: 12px; color: var(--navy);
+      font-weight: 500; letter-spacing: 0.05em;
+    }
+    .news-read::after { content: '→'; color: var(--gold); }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #07111e; border-top: 1px solid rgba(184,150,90,0.15);
+      padding: 80px 0 0;
+    }
+    .footer-inner {
+      max-width: 1400px; margin: 0 auto; padding: 0 40px;
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 40px;
+    }
+    .footer-brand-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px; color: var(--white); margin-bottom: 6px;
+    }
+    .footer-brand-tagline {
+      font-size: 12px; color: var(--gold); letter-spacing: 0.1em; margin-bottom: 20px;
+    }
+    .footer-brand-desc {
+      font-size: 13px; color: rgba(255,255,255,0.35); line-height: 1.7; max-width: 280px;
+    }
+    .footer-col-title {
+      font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--gold); font-weight: 500; margin-bottom: 20px;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a {
+      color: rgba(255,255,255,0.4); font-size: 13px; text-decoration: none;
+      transition: var(--transition);
+    }
+    .footer-links a:hover { color: rgba(255,255,255,0.8); padding-left: 4px; }
+    .footer-bottom {
+      margin-top: 60px; padding: 24px 40px;
+      border-top: 1px solid rgba(255,255,255,0.05);
+      max-width: 100%;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 12px;
+    }
+    .footer-legal { font-size: 12px; color: rgba(255,255,255,0.25); }
+    .footer-legal a { color: rgba(255,255,255,0.35); text-decoration: none; }
+    .footer-legal a:hover { color: rgba(255,255,255,0.6); }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(30px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+    .hero-left { animation: fadeInUp 1s ease 0.2s both; }
+    .hero-stats { animation: fadeInRight 1s ease 0.5s both; }
+    .fade-up {
+      opacity: 0; transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1100px) {
+      .hero-content { grid-template-columns: 1fr; gap: 60px; padding-top: 140px; }
+      .hero-stats { grid-template-columns: repeat(4, 1fr); }
+      .hero-ornament { display: none; }
+      .segments-grid { grid-template-columns: repeat(2, 1fr); }
+      .subsidiaries-grid { grid-template-columns: repeat(2, 1fr); }
+      .letter-inner { grid-template-columns: 1fr; }
+      .news-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr 1fr; }
+      .leadership-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      section { padding: 70px 0; }
+      .container { padding: 0 20px; }
+      .nav-inner { padding: 0 20px; }
+      .nav-links { display: none; }
+      .nav-mobile-btn { display: block; }
+      .hero-content { padding: 120px 20px 60px; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .about-strip-inner { grid-template-columns: 1fr; }
+      .about-strip-divider { display: none; }
+      .segments-grid { grid-template-columns: 1fr 1fr; }
+      .subsidiaries-grid { grid-template-columns: 1fr; }
+      .leadership-grid { grid-template-columns: 1fr; }
+      .leader-card { grid-template-columns: 80px 1fr; gap: 20px; padding: 32px 24px; }
+      .leader-avatar { width: 70px; height: 70px; font-size: 26px; }
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 32px; }
+      .footer-bottom { flex-direction: column; padding: 20px 20px; gap: 8px; }
+    }
+    @media (max-width: 480px) {
+      .hero-stats { grid-template-columns: 1fr 1fr; }
+      .segments-grid { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; }
+    }
+
+    /* Scroll indicator */
+    .scroll-indicator {
+      position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      z-index: 2; animation: fadeInUp 1s ease 1.2s both;
+    }
+    .scroll-text { font-size: 10px; letter-spacing: 0.2em; color: rgba(255,255,255,0.3); text-transform: uppercase; }
+    .scroll-line {
+      width: 1px; height: 50px; background: linear-gradient(to bottom, rgba(184,150,90,0.4), transparent);
+      animation: scrollPulse 2s ease infinite;
+    }
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 0.4; transform: scaleY(1); }
+      50% { opacity: 1; transform: scaleY(1.1); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-mark">BH</div>
+      <div class="nav-logo-text">
+        <span class="nav-logo-name">Berkshire Hathaway</span>
+        <span class="nav-logo-sub">Est. 1839</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+      <li class="nav-item">
+        <a href="#" class="nav-link has-dropdown">Business</a>
+        <div class="dropdown">
+          <a href="portfolio.html">Subsidiaries & Portfolio</a>
+          <a href="portfolio.html#segments">Business Segments</a>
+          <a href="portfolio.html#featured">Featured Companies</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <a href="investor-relations.html" class="nav-link has-dropdown">Investors</a>
+        <div class="dropdown">
+          <a href="investor-relations.html#annual-reports">Annual Reports</a>
+          <a href="investor-relations.html#letters">Shareholder Letters</a>
+          <a href="investor-relations.html#sec">SEC Filings</a>
+          <a href="investor-relations.html#governance">Corporate Governance</a>
+        </div>
+      </li>
+      <li class="nav-item"><a href="leadership.html" class="nav-link">Leadership</a></li>
+      <li class="nav-item"><a href="news.html" class="nav-link">News</a></li>
+      <li class="nav-item"><a href="investor-relations.html" class="nav-link nav-cta">Investor Relations</a></li>
+    </ul>
+    <button class="nav-mobile-btn" id="mobileBtn" aria-label="Toggle menu">☰</button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="portfolio.html">Subsidiaries & Portfolio</a>
+  <a href="investor-relations.html">Investor Relations</a>
+  <a href="investor-relations.html#annual-reports">Annual Reports</a>
+  <a href="investor-relations.html#letters">Shareholder Letters</a>
+  <a href="leadership.html">Leadership</a>
+  <a href="news.html">News</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-ornament"></div>
+
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span class="hero-eyebrow-text">Berkshire Hathaway Inc. · NYSE: BRK.A / BRK.B</span>
+      </div>
+      <h1 class="hero-headline">
+        Building <em>enduring value</em> across generations
+      </h1>
+      <p class="hero-sub">
+        A diversified holding company with a portfolio of exceptional businesses, guided by principles of integrity, long-term thinking, and disciplined capital allocation.
+      </p>
+      <div class="hero-btns">
+        <a href="investor-relations.html" class="btn-primary">Investor Relations</a>
+        <a href="portfolio.html" class="btn-outline">Our Businesses</a>
+      </div>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-num">$<span>908</span>B</div>
+        <div class="stat-label">Market Capitalization</div>
+        <div class="stat-sub">As of 2024</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span>90</span>+</div>
+        <div class="stat-label">Subsidiary Companies</div>
+        <div class="stat-sub">Fully owned</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">$<span>364</span>B</div>
+        <div class="stat-label">Equity Portfolio</div>
+        <div class="stat-sub">Market value</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num"><span>390</span>K</div>
+        <div class="stat-label">Employees Worldwide</div>
+        <div class="stat-sub">Across all businesses</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <span class="scroll-text">Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT STRIP -->
+<div class="about-strip">
+  <div class="about-strip-inner">
+    <div>
+      <blockquote class="about-quote">
+        "Our goal is to make meaningful investments in businesses with long-lasting competitive advantages and superior management."
+      </blockquote>
+      <div class="about-quote-attr">— Warren E. Buffett, Chairman & CEO</div>
+    </div>
+    <div class="about-strip-divider"></div>
+    <div class="about-pillars">
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">Decentralized Operations</div>
+          <div class="pillar-text">We acquire great businesses and let exceptional managers run them with full autonomy.</div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">Permanent Capital</div>
+          <div class="pillar-text">We hold businesses indefinitely, avoiding the short-term pressure that destroys long-term value.</div>
+        </div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">◈</div>
+        <div>
+          <div class="pillar-title">Financial Strength</div>
+          <div class="pillar-text">Maintaining unmatched financial strength ensures we can act decisively when opportunity arises.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BUSINESS SEGMENTS -->
+<section>
+  <div class="container">
+    <div class="fade-up">
+      <div class="section-label">
+        <div class="section-label-line"></div>
+        <span class="section-label-text">What We Do</span>
+      </div>
+      <h2 class="section-heading">Four pillars of <em>diversified strength</em></h2>
+      <p class="section-sub">Berkshire operates through four principal business segments, each representing enduring industries with durable competitive advantages.</p>
+    </div>
+    <div class="segments-grid fade-up">
+      <div class="segment-card">
+        <span class="segment-icon">🛡</span>
+        <div class="segment-name">Insurance</div>
+        <div class="segment-desc">Our insurance operations provide Berkshire with a massive, low-cost float that funds our investment activities. GEICO remains America's second-largest auto insurer.</div>
+        <div class="segment-companies">GEICO · Gen Re · Berkshire Hathaway Reinsurance</div>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">⚡</span>
+        <div class="segment-name">Energy & Utilities</div>
+        <div class="segment-desc">Berkshire Hathaway Energy operates regulated utilities and pipelines serving millions of customers across North America, the U.K., and beyond.</div>
+        <div class="segment-companies">BHE · PacifiCorp · MidAmerican Energy</div>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">🚂</span>
+        <div class="segment-name">Railroad (BNSF)</div>
+        <div class="segment-desc">BNSF Railway is one of North America's largest freight rail networks, spanning 32,500 route miles across 28 states and three Canadian provinces.</div>
+        <div class="segment-companies">BNSF Railway</div>
+      </div>
+      <div class="segment-card">
+        <span class="segment-icon">⚙</span>
+        <div class="segment-name">Manufacturing & Retail</div>
+        <div class="segment-desc">A diverse collection of manufacturing, service, and retail businesses generating substantial earnings across industrial, consumer, and building products sectors.</div>
+        <div class="segment-companies">Precision Castparts · Lubrizol · IMC · NetJets</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUBSIDIARIES -->
+<section class="subsidiaries">
+  <div class="container">
+    <div class="fade-up" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;">
+      <div>
+        <div class="section-label">
+          <div class="section-label-line"></div>
+          <span class="section-label-text">Our Companies</span>
+        </div>
+        <h2 class="section-heading">Featured <em>subsidiaries</em></h2>
+      </div>
+      <a href="portfolio.html" style="font-size:13px; color:var(--gold); text-decoration:none; letter-spacing:0.08em; text-transform:uppercase; font-weight:500; display:flex; align-items:center; gap:8px;">View All Companies <span>→</span></a>
+    </div>
+    <div class="subsidiaries-grid fade-up">
+      <a href="portfolio.html#geico" class="sub-card">
+        <div class="sub-abbr">GEI</div>
+        <div class="sub-name">GEICO</div>
+        <div class="sub-desc">Government Employees Insurance Company — America's second-largest auto insurer, serving over 17 million policyholders with industry-leading rates.</div>
+        <span class="sub-tag">Insurance</span>
+      </a>
+      <a href="portfolio.html#bnsf" class="sub-card">
+        <div class="sub-abbr">BNSF</div>
+        <div class="sub-name">BNSF Railway</div>
+        <div class="sub-desc">The largest freight railroad in North America by revenue and volume, moving essential commodities that fuel the American economy.</div>
+        <span class="sub-tag">Transportation</span>
+      </a>
+      <a href="portfolio.html#bhe" class="sub-card">
+        <div class="sub-abbr">BHE</div>
+        <div class="sub-name">Berkshire Hathaway Energy</div>
+        <div class="sub-desc">A global energy company with diverse assets in regulated utilities, wind, solar, natural gas pipelines, and real estate brokerage.</div>
+        <span class="sub-tag">Energy</span>
+      </a>
+      <a href="portfolio.html#pcc" class="sub-card">
+        <div class="sub-abbr">PCC</div>
+        <div class="sub-name">Precision Castparts</div>
+        <div class="sub-desc">A world leader in complex metal components and products, serving aerospace, defense, and industrial markets globally.</div>
+        <span class="sub-tag">Manufacturing</span>
+      </a>
+      <a href="portfolio.html#netjets" class="sub-card">
+        <div class="sub-abbr">NJ</div>
+        <div class="sub-name">NetJets</div>
+        <div class="sub-desc">The world's largest private aviation company, pioneering fractional aircraft ownership since 1964 with unmatched safety and reliability.</div>
+        <span class="sub-tag">Aviation</span>
+      </a>
+      <a href="portfolio.html#dairy-queen" class="sub-card">
+        <div class="sub-abbr">DQ</div>
+        <div class="sub-name">Dairy Queen</div>
+        <div class="sub-desc">An iconic American quick-service restaurant chain with over 7,000 locations globally, serving beloved treats since 1940.</div>
+        <span class="sub-tag">Retail & Food</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- SHAREHOLDER LETTER -->
+<section class="letter-section">
+  <div class="letter-bg-text">Letter</div>
+  <div class="container">
+    <div class="letter-inner">
+      <div class="fade-up">
+        <div class="letter-year">2024</div>
+        <h2 class="letter-title">Annual Letter to <em>Shareholders</em></h2>
+        <p class="letter-excerpt">
+          "Berkshire now operates as a partnership, with its long-term owners — you — being its true proprietors and management its stewards. We aim to be worthy of that trust."
+        </p>
+        <a href="investor-relations.html#letters" class="letter-btn">Read Full Letter</a>
+      </div>
+      <div class="letter-card fade-up">
+        <div class="letter-card-label">2024 Highlights</div>
+        <div class="letter-card-stat">
+          <div class="letter-card-stat-num">$<span style="color:var(--gold)">47.4</span>B</div>
+          <div class="letter-card-stat-label">Operating Earnings</div>
+        </div>
+        <div class="letter-divider"></div>
+        <div class="letter-card-stat">
+          <div class="letter-card-stat-num">$<span style="color:var(--gold)">325</span>B</div>
+          <div class="letter-card-stat-label">Total Shareholders' Equity</div>
+        </div>
+        <div class="letter-divider"></div>
+        <div class="letter-card-stat">
+          <div class="letter-card-stat-num">$<span style="color:var(--gold)">334</span>B</div>
+          <div class="letter-card-stat-label">Cash & T-Bill Holdings</div>
+        </div>
+        <div class="letter-divider"></div>
+        <a href="investor-relations.html#annual-reports" class="letter-btn" style="font-size:12px; margin-top:8px; display:inline-flex;">View Annual Report</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section>
+  <div class="container">
+    <div class="fade-up" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;">
+      <div>
+        <div class="section-label">
+          <div class="section-label-line"></div>
+          <span class="section-label-text">Our Leaders</span>
+        </div>
+        <h2 class="section-heading">Guided by <em>exceptional stewardship</em></h2>
+      </div>
+      <a href="leadership.html" style="font-size:13px; color:var(--gold); text-decoration:none; letter-spacing:0.08em; text-transform:uppercase; font-weight:500; display:flex; align-items:center; gap:8px;">Full Leadership <span>→</span></a>
+    </div>
+    <div class="leadership-grid fade-up">
+      <div class="leader-card">
+        <div class="leader-avatar">WB</div>
+        <div>
+          <div class="leader-name">Warren E. Buffett</div>
+          <div class="leader-title">Chairman & Chief Executive Officer</div>
+          <div class="leader-bio">Often called the "Oracle of Omaha," Warren Buffett has led Berkshire Hathaway since 1965, compounding book value at approximately 20% annually over six decades — one of the greatest investment records in history.</div>
+          <a href="leadership.html#buffett" class="leader-more">View Profile</a>
+        </div>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar">GG</div>
+        <div>
+          <div class="leader-name">Greg Abel</div>
+          <div class="leader-title">Vice Chairman — Non-Insurance Operations</div>
+          <div class="leader-bio">Greg Abel oversees Berkshire's non-insurance business operations and is widely recognized as the designated successor to Buffett, having led Berkshire Hathaway Energy with exceptional results.</div>
+          <a href="leadership.html#abel" class="leader-more">View Profile</a>
+        </div>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar">AJ</div>
+        <div>
+          <div class="leader-name">Ajit Jain</div>
+          <div class="leader-title">Vice Chairman — Insurance Operations</div>
+          <div class="leader-bio">Ajit Jain has built Berkshire's insurance operations into a world-class enterprise. Buffett has credited him with creating tens of billions in value through his extraordinary underwriting judgment.</div>
+          <a href="leadership.html#jain" class="leader-more">View Profile</a>
+        </div>
+      </div>
+      <div class="leader-card">
+        <div class="leader-avatar">MH</div>
+        <div>
+          <div class="leader-name">Marc D. Hamburg</div>
+          <div class="leader-title">Senior Vice President & CFO</div>
+          <div class="leader-bio">Marc Hamburg serves as Berkshire's Chief Financial Officer, overseeing the company's financial reporting and maintaining the rigorous accounting transparency that Berkshire shareholders depend upon.</div>
+          <a href="leadership.html#hamburg" class="leader-more">View Profile</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWS -->
+<section class="news">
+  <div class="container">
+    <div class="fade-up" style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;">
+      <div>
+        <div class="section-label">
+          <div class="section-label-line"></div>
+          <span class="section-label-text">Latest News</span>
+        </div>
+        <h2 class="section-heading">Recent <em>announcements</em></h2>
+      </div>
+      <a href="news.html" style="font-size:13px; color:var(--gold); text-decoration:none; letter-spacing:0.08em; text-transform:uppercase; font-weight:500; display:flex; align-items:center; gap:8px;">All News <span>→</span></a>
+    </div>
+    <div class="news-grid fade-up">
+      <a href="news.html#1" class="news-card featured">
+        <div class="news-card-img">BH</div>
+        <div class="news-card-body">
+          <div class="news-date">February 2025</div>
+          <div class="news-title">Berkshire Hathaway Releases 2024 Annual Report and Shareholder Letter</div>
+          <div class="news-excerpt">Warren Buffett's annual letter to shareholders reflects on Berkshire's record operating earnings, significant cash holdings, and the company's enduring competitive position in its core businesses.</div>
+          <span class="news-read">Read More</span>
+        </div>
+      </a>
+      <a href="news.html#2" class="news-card">
+        <div class="news-card-img" style="height:160px; font-size:50px;">Q4</div>
+        <div class="news-card-body">
+          <div class="news-date">January 2025</div>
+          <div class="news-title">Fourth Quarter 2024 Earnings Results</div>
+          <div class="news-excerpt">Berkshire reports strong Q4 results driven by insurance underwriting and investment income.</div>
+          <span class="news-read">Read More</span>
+        </div>
+      </a>
+      <a href="news.html#3" class="news-card">
+        <div class="news-card-img" style="height:160px; font-size:50px;">★</div>
+        <div class="news-card-body">
+          <div class="news-date">May 2024</div>
+          <div class="news-title">2024 Annual Meeting of Shareholders — Omaha</div>
+          <div class="news-excerpt">The 2024 meeting drew record attendance as shareholders gathered to hear from Buffett and Abel on Berkshire's future direction.</div>
+          <span class="news-read">Read More</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand-name">Berkshire Hathaway Inc.</div>
+      <div class="footer-brand-tagline">NYSE: BRK.A · BRK.B</div>
+      <div class="footer-brand-desc">3555 Farnam Street, Suite 1440<br>Omaha, Nebraska 68131<br><br>© 2025 Berkshire Hathaway Inc. All rights reserved.</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Company</div>
+      <ul class="footer-links">
+        <li><a href="about.html">About Berkshire</a></li>
+        <li><a href="about.html#history">Our History</a></li>
+        <li><a href="about.html#philosophy">Investment Philosophy</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="portfolio.html">Our Businesses</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Investors</div>
+      <ul class="footer-links">
+        <li><a href="investor-relations.html">Investor Relations</a></li>
+        <li><a href="investor-relations.html#annual-reports">Annual Reports</a></li>
+        <li><a href="investor-relations.html#letters">Shareholder Letters</a></li>
+        <li><a href="investor-relations.html#sec">SEC Filings</a></li>
+        <li><a href="investor-relations.html#governance">Governance</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">News</div>
+      <ul class="footer-links">
+        <li><a href="news.html">Press Releases</a></li>
+        <li><a href="news.html#earnings">Earnings Releases</a></li>
+        <li><a href="news.html#meetings">Annual Meeting</a></li>
+        <li><a href="news.html#media">Media Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Legal</div>
+      <ul class="footer-links">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+        <li><a href="#">Accessibility</a></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-legal">© 2025 Berkshire Hathaway Inc. All rights reserved. This website is for informational purposes only and does not constitute an offer to sell or solicitation of an offer to buy any securities.</div>
+    <div class="footer-legal"><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Contact IR</a></div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile menu
+  document.getElementById('mobileBtn').addEventListener('click', () => {
+    const m = document.getElementById('mobileMenu');
+    m.classList.toggle('open');
+  });
+
+  // Fade-up on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
